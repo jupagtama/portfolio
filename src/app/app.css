@@ -1,0 +1,88 @@
+.main {
+    justify-items: center;
+    padding: 100px;
+}
+
+.content {
+    font-size: 250px;
+    line-height: 230px;
+    font-weight: bold;
+    margin-left: -500px;
+}
+
+@keyframes slideRight {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideLeft {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.firstname {
+    color: rgba(255,255,255);
+    animation-name: slideLeft;
+    animation-duration: 1.5s;
+}
+
+.lastname {
+    color: rgba(20,220,220);
+    margin-bottom: -40px;
+    animation-name: slideLeft;
+    animation-duration: 1.75s;
+}
+
+.subtitle {
+    font-size: 100px;
+    animation-name: slideLeft;
+    animation-duration: 2s;
+}
+
+hr {
+    margin: -50px;
+}
+
+.info {
+    margin-top: 70px;
+    font-weight: normal;
+    font-family: system-ui;
+    font-size: 30px;
+    line-height: 60px;
+}
+
+.bigtitle {
+    font-size: 50px;
+    font-family: Anton;
+}
+
+.smalltitle {
+    font-size: 30px;
+    font-family: Anton;
+}
+
+.education {
+    position: absolute;
+    right: 0;
+    text-align: right;
+    margin-top: 80px;
+    margin-right: 200px;
+    animation-name: slideRight;
+    animation-duration: 1s;
+}
+
+.bodytext {
+    font-size: 20px;
+}
